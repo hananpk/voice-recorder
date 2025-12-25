@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VN Voice Recorder</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://kit.fontawesome.com/0edb635d7a.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.core.min.js"
+    integrity="sha512-d00Brs/+XQUUaO0Y9Uo8Vw63o7kS6ZcLM2P++17kALrI8oihAfL4pl1jQObeRBgv06j7xG0GHOhudAW0BdrycA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script type="module" src="./js/script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="search-box">
+      <div class="search-wrapper">
+        <span id="search-label"><i class="fa-solid fa-magnifying-glass"></i> Search</span>
+        <input type="text" id="recordingName" />
+      </div>
+      <button id="ask-ai"><img src="./assets/images/brain.svg" alt="AI"> Ask AI</button>
+    </div>
+    <h2>App Name</h2>
+    <div class="controls">
+      <button id="delete-all"><img src="./assets/images/plus.svg" alt="Plus-icon"></button>
+      <button id="sort-recordings"><img src="./assets/images/calendar.svg" alt="AI"></button>
+      <button id="sort-recordings"><img src="./assets/images/settings.svg" alt="AI"></button>
+    </div>
+  </header>
+  <main>
+    <div id="recordings">
+      <div id="recordings-list">
+        <!-- injecting data from JS -->
+        <div class="recording-item"></div>
+      </div>
+    </div>
+
+    <!-- recording controls -->
+    <div id="record-controls">
+      <span class="expand"><i class="fa-solid fa-angle-up"></i></span>
+      <div class="waveform-container">
+        <canvas class="wave-container" id="waveform"></canvas>
+        <span class="timer"><i class="fa-solid fa-play"></i> 0:00</span>
+      </div>
+      <button id="record-button">Start</button>
+    </div>
+  </main>
+
+</body>
+
+</html>
